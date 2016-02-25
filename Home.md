@@ -4,7 +4,7 @@ Welcome to the KISS_OSD wiki!
 
 the serial connection is 8bit 115200baud full duplex you can get the datas at serial1 (RX/TX pins next to the USB port) the FC will only answer to requests of on the serial, as long as there is no USB plugged in.
 
-to request the telemetry data simply write 0x20 to it. the replay function lookes like this:
+to request the telemetry data simply write `0x20` to it. the replay function lookes like this:
 
 	// GUI viewable variables
 	
@@ -56,7 +56,7 @@ to request the telemetry data simply write 0x20 to it. the replay function looke
 
 the channel order is throttle, roll, pitch, yaw, aux 1234
 
-gyro and acc datas are send X,Y,Z//0,1,2
+gyro and acc datas are send `X,Y,Z//0,1,2`
 
 the ESC's telemetry is for each ESC
 
@@ -68,7 +68,7 @@ the ESC's telemetry is for each ESC
 
 the checksum becomes useless as there are too many bytes now. i will add a real CRC in future. if you still want to use it, it is the average of all bytes send (excluding the two start bytes and its self)
 
-floats are used *1000 so (float)1.0f == (int16_t)1000
+floats are used *1000 so `(float)1.0f == (int16_t)1000`
 
 16bit wariables are sent with high byte first
 
